@@ -109,11 +109,11 @@
                     Professional E-Governance & <span class="text-emerald-400">Document Services</span>
                 </h1>
                 <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
-                    Welcome to <strong>LONGTIME E-GOVERNANCE PRIVATE LIMITED</strong>. Pay securely for any assisted citizen service, tax filing, or custom documentation task using our official Cashfree payment gateway. Managed under Director <strong>JAHAN UDDIN</strong>.
+                    Welcome to <strong>LONGTIME E-GOVERNANCE PRIVATE LIMITED</strong>. Pay securely for any assisted citizen service, tax filing, or custom documentation task using our official Cashfree payment gateway. Managed under Director <strong>LONGTIME E-GOVERNANCE PRIVATE LIMITED</strong>.
                 </p>
                 <div class="bg-white/10 border border-white/15 rounded-2xl p-4 flex flex-wrap gap-6 text-xs sm:text-sm">
-                    <div><span>Support Email: <strong class="text-emerald-300">jahanuddin2018@gmail.com</strong></span></div>
-                    <div><span>Helpline: <strong class="text-white">+91 7896466529</strong></span></div>
+                    <div><span>Support Email: <strong class="text-emerald-300">longtimeegovernanceprivetlimited@gmail.com</strong></span></div>
+                    <div><span>Helpline: <strong class="text-white">+91 no</strong></span></div>
                 </div>
             </div>
 
@@ -223,7 +223,7 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-4 gap-8">
             <div>
                 <h3 class="font-bold text-white text-sm mb-2">LONGTIME E-GOVERNANCE PRIVATE LIMITED</h3>
-                <p>Director: <strong class="text-white">JAHAN UDDIN</strong></p>
+                <p>Director: <strong class="text-white">LONGTIME E-GOVERNANCE PRIVATE LIMITED</strong></p>
                 <p class="mt-1">Website: <strong class="text-white">https://longtime.in</strong></p>
                 <p class="mt-1">Payment Link: <a href="https://cfpe.me/longtime" target="_blank" class="text-emerald-400 underline">cfpe.me/longtime</a></p>
             </div>
@@ -237,8 +237,8 @@
             </div>
             <div>
                 <h4 class="font-bold text-white mb-2">Contact &amp; Grievance</h4>
-                <p>Officer: <strong class="text-slate-200">JAHAN UDDIN</strong></p>
-                <p class="mt-1">Email: jahanuddin2018@gmail.com</p>
+                <p>Officer: <strong class="text-slate-200">LONGTIME E-GOVERNANCE PRIVATE LIMITED</strong></p>
+                <p class="mt-1">Email: longtimeegovernanceprivetlimited@gmail.com</p>
                 <p class="mt-1">Phone: +91 7896466529</p>
             </div>
             <div>
@@ -257,7 +257,7 @@
             <div class="bg-slate-950 text-white px-6 py-4 flex items-center justify-between shrink-0">
                 <div>
                     <h3 id="policy-modal-title" class="font-bold text-base">Terms &amp; Conditions</h3>
-                    <p class="text-[11px] text-slate-400">LONGTIME E-GOVERNANCE PRIVATE LIMITED • Director: JAHAN UDDIN</p>
+                    <p class="text-[11px] text-slate-400">LONGTIME E-GOVERNANCE PRIVATE LIMITED • Director: JAHAN</p>
                 </div>
                 <button onclick="closePolicyModal()" class="text-slate-400 hover:text-white p-1">
                     <i data-lucide="x" class="w-5 h-5"></i>
@@ -276,7 +276,7 @@
             </div>
 
             <div class="px-6 py-3.5 bg-slate-50 border-t border-slate-200 flex items-center justify-between shrink-0">
-                <span class="text-[11px] text-slate-500">Support: jahanuddin2018@gmail.com | +91 7896466529</span>
+                <span class="text-[11px] text-slate-500">Support: longtimeegovernanceprivetlimited@gmail.com | not applicable</span>
                 <button onclick="closePolicyModal()" class="px-4 py-2 rounded-xl bg-slate-900 text-white text-xs font-semibold">Close</button>
             </div>
         </div>
@@ -298,7 +298,7 @@
                 title: 'Terms & Conditions — LONGTIME E-GOVERNANCE PRIVATE LIMITED',
                 html: `
                     <p><strong>Effective Date:</strong> November 2026 | <strong>Website:</strong> https://longtime.in</p>
-                    <p>Welcome to <strong>LONGTIME E-GOVERNANCE PRIVATE LIMITED</strong>, owned and operated under Director <strong>JAHAN UDDIN</strong>. By accessing this portal or making a payment via <strong>https://cfpe.me/longtime</strong>, you agree to the following terms:</p>
+                    <p>Welcome to <strong>LONGTIME E-GOVERNANCE PRIVATE LIMITED</strong>, owned and operated under Director <strong>LONGTIME E-GOVERNANCE PRIVATE LIMITED</strong>. By accessing this portal or making a payment via <strong>https://cfpe.me/longtime</strong>, you agree to the following terms:</p>
                     <h4 class="font-bold text-slate-900">1. Nature of Services (Private Facilitation)</h4>
                     <p>We provide private assisted documentation, online application preparation, and tax compliance facilitation services. We are an independent private entity and are <strong>NOT</strong> affiliated with UIDAI, NSDL, Income Tax Department, or any Government authority.</p>
                     <h4 class="font-bold text-slate-900">2. Pricing &amp; Payment Terms</h4>
@@ -306,7 +306,7 @@
                     <h4 class="font-bold text-slate-900">3. Applicant Responsibility</h4>
                     <p>Applicants must submit genuine, accurate KYC and supporting documents. Processing timelines depend on document verification and respective portal workflows.</p>
                     <h4 class="font-bold text-slate-900">4. Governing Law &amp; Grievance Redressal</h4>
-                    <p>These terms are governed by the laws of India with jurisdiction in Assam. For queries, contact Director <strong>JAHAN UDDIN</strong> at <strong>jahanuddin2018@gmail.com</strong> or <strong>+91 7896466529</strong>.</p>
+                    <p>These terms are governed by the laws of India with jurisdiction in Assam. For queries, contact Director <strong>LONGTIME E-GOVERNANCE PRIVATE LIMITED</strong> at <strong>longtimeegovernanceprivetlimited@gmail.com</strong> or <strong>+91 not available</strong>.</p>
                 `
             },
             privacy: {
@@ -318,7 +318,7 @@
                     <h4 class="font-bold text-slate-900">2. Secure Payment Processing</h4>
                     <p>All digital payments are processed via PCI-DSS compliant Cashfree Payment Gateway (https://cfpe.me/longtime). We do not store debit/credit card numbers, CVV, or UPI PINs.</p>
                     <h4 class="font-bold text-slate-900">3. Data Protection Contact</h4>
-                    <p>To update or delete your records, write to our Grievance Officer <strong>JAHAN UDDIN</strong> at <strong>jahanuddin2018@gmail.com</strong> or call <strong>+91 7896466529</strong>.</p>
+                    <p>To update or delete your records, write to our Grievance Officer <strong>LONGTIME E-GOVERNANCE PRIVATE LIMITED</strong> at <strong>longtimeegovernanceprivetlimited@gmail.com</strong> or call <strong>not available</strong>.</p>
                 `
             },
             refund: {
@@ -330,7 +330,7 @@
                     <h4 class="font-bold text-slate-900">2. Failed or Duplicate Transactions</h4>
                     <p>In case of duplicate billing or technical payment failure where service is not initiated, the full amount is refunded automatically.</p>
                     <h4 class="font-bold text-slate-900">3. Refund Processing Timeline</h4>
-                    <p>Approved refunds are credited strictly to the <strong>original payment source</strong> within <strong>5 to 7 working days</strong>. Contact <strong>jahanuddin2018@gmail.com</strong> or <strong>+91 7896466529</strong> with your Payment Reference ID.</p>
+                    <p>Approved refunds are credited strictly to the <strong>original payment source</strong> within <strong>5 to 7 working days</strong>. Contact <strong>longtimeegovernanceprivetlimited@gmail.com</strong> or <strong>+91 7896466529</strong> with your Payment Reference ID.</p>
                 `
             }
         };
